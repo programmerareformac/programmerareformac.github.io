@@ -14,4 +14,4 @@ Private Markdown and plain-text notes that run entirely in your browser.
 - **Encrypted backups** use AES-256-GCM with a key derived from your passphrase (PBKDF2-SHA-256, 600,000 iterations), through the browser's built-in Web Crypto API. A forgotten passphrase cannot be recovered.
 - **Notes are not encrypted inside the browser.** Anyone using your unlocked device and browser can read them. Clearing the browser's site data deletes them, so keep backups.
 
-This repository contains only the finished app (version 1.1.0). It is published with GitHub Pages. Never upload notes or backups here; the repository is public.
+This repository contains only the finished app (version 1.2.0). It is published with GitHub Pages. Never upload notes or backups here; the repository is public.
